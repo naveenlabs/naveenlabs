@@ -53,7 +53,7 @@
 <p align="center">
   <a href="https://github.com/naveenlabs/OTO-Decks-DJ"><img src="Assets/arsenal/OTO-Decks-DJ.webp" width="32.5%" alt="OTO Decks: dual-deck DJ mixer in C++17 and JUCE"></a>
   <a href="https://github.com/naveenlabs/Cricket-World-Cup-Analytics-Database"><img src="Assets/arsenal/Cricket-World-Cup-Analytics-Database.webp" width="32.5%" alt="Cricket World Cup Analytics Database: 398 matches, 15 SQL investigations"></a>
-  <a href="https://github.com/naveenlabs/Snooker-Game"><img src="Assets/arsenal/Snooker-Game.webp" width="32.5%" alt="Snooker Game: p5.js and Matter.js"></a>
+  <a href="https://github.com/naveenlabs/2D-Platformer-Game"><img src="Assets/arsenal/2D-Platformer-Game.webp" width="32.5%" alt="2D Platformer: drawn entirely in p5.js code"></a>
 </p>
 
 <div align="center">
@@ -63,10 +63,10 @@
 <p align="center">
   <a href="https://github.com/naveenlabs/Skinmaxxing-App"><img src="Assets/arsenal/Skinmaxxing-App.webp" width="32.5%" alt="Skinmaxxing: local-first skincare PWA"></a>
   <a href="https://github.com/naveenlabs/Image-Processing-App"><img src="Assets/arsenal/Image-Processing-App.webp" width="32.5%" alt="Image Processing App: live webcam lab in p5.js and ml5.js"></a>
-  <a href="https://github.com/naveenlabs/Event-Management-System"><img src="Assets/arsenal/Event-Management-System.webp" width="32.5%" alt="Eventra: event management system"></a>
+  <a href="https://github.com/naveenlabs/Snooker-Game"><img src="Assets/arsenal/Snooker-Game.webp" width="32.5%" alt="Snooker Game: p5.js and Matter.js"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/naveenlabs/2D-Platformer-Game"><img src="Assets/arsenal/2D-Platformer-Game.webp" width="32.5%" alt="2D Platformer: drawn entirely in p5.js code"></a>
+  <a href="https://github.com/naveenlabs/Event-Management-System"><img src="Assets/arsenal/Event-Management-System.webp" width="32.5%" alt="Eventra: event management system"></a>
   <a href="https://github.com/naveenlabs/Machine-Learning-Comparative-Analysis"><img src="Assets/arsenal/Machine-Learning-Comparative-Analysis.webp" width="32.5%" alt="Machine Learning Comparative Analysis: PCA and K-Means from scratch"></a>
   <a href="https://github.com/naveenlabs/Audio-Signal-Processing-Suite"><img src="Assets/arsenal/Audio-Signal-Processing-Suite.webp" width="32.5%" alt="Audio Signal Processing Suite"></a>
 </p>
