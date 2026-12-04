@@ -55,18 +55,18 @@ def tile(owner, name):
         img, alt = c['image'], c['alt']
     else:  # a repo with no custom card yet: GitHub's own social preview
         img, alt = f'https://opengraph.githubassets.com/1/{owner}/{name}', name.replace('-', ' ')
-    return f'<a href="{href}"><img src="{img}" width="49%" alt="{alt}"></a>'
+    return f'<a href="{href}"><img src="{img}" width="32.5%" alt="{alt}"></a>'
 
 
 def classified():
     c = CFG['classified']
-    return f'<img src="{c["image"]}" width="49%" alt="{c["alt"]}">'
+    return f'<img src="{c["image"]}" width="32.5%" alt="{c["alt"]}">'
 
 
 def rows(tiles):
     out = []
-    for i in range(0, len(tiles), 2):
-        out.append('<p align="center">\n  ' + '\n  '.join(tiles[i:i + 2]) + '\n</p>')
+    for i in range(0, len(tiles), 3):
+        out.append('<p align="center">\n  ' + '\n  '.join(tiles[i:i + 3]) + '\n</p>')
     return '\n'.join(out)
 
 
@@ -74,13 +74,11 @@ def build(pinned):
     pin_keys = {(o.lower(), n.lower()) for o, n in pinned}
     top = [tile(o, n) for o, n in pinned]
     rest = [tile(USER, c['repo']) for c in CFG['cards'] if (USER.lower(), c['repo'].lower()) not in pin_keys]
-    if len(top) % 2:
+    if len(top) % 3:
         top.append(classified())
     else:
         rest.append(classified())
-    parts = [START,
-             '<div align="center">\n  <img src="Assets/ui/arsenal-strip.svg" width="100%" alt="Pinned loadout: auto-synced with my GitHub pins. Click any card to enter the repo.">\n</div>',
-             rows(top)]
+    parts = [START, rows(top)]
     if rest:
         n = len(rest) - (1 if classified() in rest else 0)
         more = f'+{n} more project{"s" if n != 1 else ""}' + (' + 1 classified' if CFG.get('classified') and classified() in rest else '')
