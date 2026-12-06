@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="Assets/desert/hero.svg" width="100%" alt="NAVEEN. A naveenlabs production. Building intelligent systems. AI/ML Engineer, Code Terrorist, Caffeine-Powered Menace to Society.">
+<img src="Assets/desert/hero.svg" width="100%" alt="NAVEEN. A naveenlabs production. Building intelligent systems. AI/ML Engineer. Heisenberg of Code. Caffeine-Powered Kingpin. The one who knocks.">
 
 <img src="https://komarev.com/ghpvc/?username=naveenlabs&label=WITNESSES&color=E0702F&style=for-the-badge&labelColor=14100D" alt="Visitors">
-<img src="https://img.shields.io/badge/STATUS-BUILDING-F2A541?style=for-the-badge&labelColor=14100D" alt="Status: building">
-<img src="https://img.shields.io/badge/OPEN_TO-AI%2FML_INTERNSHIPS-C9A46A?style=for-the-badge&labelColor=14100D" alt="Open to AI/ML internships">
+<img src="https://img.shields.io/badge/STATUS-BUILDING-F2A541?style=for-the-badge&labelColor=14100D" alt="Status: cooking">
+<img src="https://img.shields.io/badge/OPEN_TO-AI%2FML_INTERNSHIPS-C9A46A?style=for-the-badge&labelColor=14100D" alt="Open to AI/ML internships. Better call Naveen.">
 
 <br>
 <picture><source media="(prefers-color-scheme: light)" srcset="Assets/desert/chap-subject-light.svg"><img src="Assets/desert/chap-subject.svg" width="100%" alt="Chapter I: The Subject"></picture>
-<img src="Assets/desert/subject.svg" width="100%" alt="Case file 001, subject profile. Name: Naveen. Role: AI/ML Engineer. Alias: Code Terrorist. Threat level: Caffeine-Powered Menace to Society. Bro I literally teach machines to be smarter than you while you're scrolling TikTok. It's giving God complex energy fr. They told me I was dangerous. I said &quot;slay&quot; and kept going. No cap bestie. My Addiction: Coffee (it's not even coffee anymore it's just espresso). My Religion: Neural Networks (they're my children now). Currently Breaking: Deep Learning, TensorFlow/PyTorch going absolutely CRAZY, NLP (emotions SCREAM), Real-time Audio DSP (it slaps different), Game Physics, Intrusion Detection (catching hackers like Pokémon), Your Expectations, The Laws of Physics, Common Sense. Build it. BREAK IT. Fix it in the most unhinged way possible. Break it AGAIN. Somehow it works??? My code's literally schizophrenic fr — sometimes it's mid, sometimes it's the most brilliant thing you've ever seen. Literally Schrödinger's Code no lie.">
-<img src="Assets/desert/statement.svg" width="100%" alt="Statement of the subject, why I build: Bro I CANNOT be stopped. Like literally cannot. One day I woke up and said &quot;imma teach machines to think better than humans&quot; and now I'm out here ARCHITECTING THE FUTURE while running on 4 espressos, 2 hours of sleep, and pure spite. It's the undiagnosed ADHD mixed with autism energy fr fr. The world NEEDS someone deranged enough to try the impossible. That's literally me. I'm doing it. Right now. The future's gonna be absolutely UNHINGED and it's lowkey my fault and I'm NOT apologizing bestie. I'm not just building the future. I'm building a future that's absolutely mental. And I'm doing it ANYWAY no matter what.">
+<img src="Assets/desert/subject.svg" width="100%" alt="Case file 001, subject profile. Name: Naveen. Role: AI/ML Engineer. Alias: Heisenberg. Threat level: Caffeine-Powered Menace to Society. Yo. I teach machines to be smarter than you while you scroll TikTok. Tread lightly. They told me I was dangerous. I said &quot;Say my name.&quot; and kept cooking. My Addiction: Coffee. Not even coffee anymore. Pure espresso. 99.1% pure, bitch. My Religion: Neural Networks. My children now. I'd burn the world down for them. Currently Breaking: Deep Learning, TensorFlow/PyTorch (yeah, science!), NLP (emotions off the charts), Real-time Audio DSP (blue sky purity), Game Physics, Intrusion Detection (I find the rats, Hank would be proud), Your Expectations, The Laws of Physics, Common Sense. Build it. BREAK IT. Fix it in the most criminal way possible. Break it AGAIN. Somehow it works??? My code has a split personality: some batches are street-corner garbage, some are the purest product you've ever seen. Schrödinger's Code. Heisenberg's, really. I am the one who knocks on the compiler.">
+<img src="Assets/desert/statement.svg" width="100%" alt="Statement of the subject, why I build: Listen. Listen to me. I CANNOT be stopped. One day I woke up and said &quot;I'm teaching machines to think better than humans.&quot; Now I'm ARCHITECTING THE FUTURE on 4 espressos, 2 hours of sleep, and pure spite. Undiagnosed ADHD mixed with autism, cooked to perfection. The world NEEDS a man twisted enough to try the impossible. That's me. Right now. The future's gonna be ruthless and it's partly my fault. I'm NOT apologizing. I'm not in danger. I AM the danger. I'm building a future that's absolutely mental. No half measures. Tread lightly. Say my name.">
 
 <br>
 <picture><source media="(prefers-color-scheme: light)" srcset="Assets/desert/chap-shelf-light.svg"><img src="Assets/desert/chap-shelf.svg" width="100%" alt="Chapter II: The Reagent Shelf"></picture>
-<img src="Assets/desert/shelf.svg" width="100%" alt="My skill tier list. S: Python, C++, JavaScript, TensorFlow, PyTorch (I'm unhinged no cap, skill issue? not me). A: SQL, scikit-learn, NumPy, Pandas, JUCE (too powerful fr fr, these hit different). B: HTML5, CSS3, Matplotlib, p5.js (lowkey goated, I'm built different). C: I'm not ready yet lmao. D: literally who? not me bestie.">
+<img src="Assets/desert/shelf.svg" width="100%" alt="My skill tier list. S: Python, C++, JavaScript, TensorFlow, PyTorch (99.1% pure. Yeah, science, bitch!). A: SQL, scikit-learn, NumPy, Pandas, JUCE (blue sky purity, premium product). B: HTML5, CSS3, Matplotlib, p5.js (solid product, sells itself). C: Not ready. Still in the lab. D: Never heard of 'em. Don't know the guy.">
 
 <br>
 <picture><source media="(prefers-color-scheme: light)" srcset="Assets/desert/chap-evidence-light.svg"><img src="Assets/desert/chap-evidence.svg" width="100%" alt="Chapter III: The Evidence"></picture>
@@ -35,7 +35,7 @@
 
 <div align="center">
 <details>
-<summary><kbd>&nbsp;▼&nbsp; OPEN THE FULL ARSENAL &nbsp;▼&nbsp;</kbd> &nbsp;<sub>+9 more projects + 1 classified · same unhinged polish</sub></summary>
+<summary><kbd>&nbsp;▼&nbsp; OPEN THE FULL ARSENAL &nbsp;▼&nbsp;</kbd> &nbsp;<sub>+9 more batches + 1 classified · 99.1% pure, every one</sub></summary>
 
 <p align="center">
   <a href="https://github.com/naveenlabs/Skinmaxxing-App"><img src="Assets/arsenal/desert/Skinmaxxing-App.webp" width="32.5%" alt="Skinmaxxing: local-first skincare PWA"></a>
@@ -65,22 +65,22 @@
 
 <br>
 <picture><source media="(prefers-color-scheme: light)" srcset="Assets/desert/chap-notes-light.svg"><img src="Assets/desert/chap-notes.svg" width="100%" alt="Chapter IV: Field Notes"></picture>
-<img src="Assets/desert/notes.svg" width="100%" alt="Interests: Gym Bro Cycle (+ Bulk. - Cut. + Regret. - Repeat.) Endless cycle of gaining and losing the same 5 pounds like it's a mandatory side quest designed by Satan himself. White Monster probably replacing my blood cells at this point. Peak gym delusion. Peak discipline. Zero peace. No cap fr fr. Cricket Fanatic: Emotionally attached to cricket like it's a religion. Humanity peaked at this sport no cap. Professional backseat analyst during every match. Yelling at the screen like they can hear me. Playing skills? Respectfully mid. Watching skills? Hall of fame energy no lie. Movies and Series: Breaking Bad mentality permanently installed in my brain bestie. 3AM movie marathons hitting different. Series binges that destroy sleep schedules fr fr. Entire weekends sacrificed to fictional universes because reality occasionally lacks cinematic quality and that's giving boring energy. Open for: Collaboration: Building ambitious projects with people equally unhinged about creating cool stuff. Let's make something that goes hard fr fr. Opportunities: AI/ML internships, freelance work, contracts, startup projects, research, development. If it involves building something meaningful and unhinged, I'm listening bestie. Discussion: Code, AI, cricket debates (I will argue), gym science, movies, startups, tech, or the slow collapse of human attention spans through TikTok. Literally anything. No cap. Mentorship: Learning fast. Sharing faster. Either direction works. I'm built for both no lie.">
+<img src="Assets/desert/notes.svg" width="100%" alt="Interests: The Gym Cycle (+ Bulk. - Cut. + Regret. - Repeat.) Gaining and losing the same 5 pounds, like a shift Gus Fring assigned me. White Monster is replacing my blood. Peak delusion. Peak discipline. Zero peace. I'm in the gym business, yo. Cricket Fanatic: Cricket is my religion. Humanity peaked at this sport. Say otherwise and we have a problem. Backseat analyst every match, yelling at the screen like Hank at a suspect. Playing skills? Weak product. Watching skills? Heisenberg level. Movies and Series: Breaking Bad is permanently installed in my brain, bitch. 3AM marathons. Cooking all night. Series binges that wreck my sleep. Whole weekends gone to fictional worlds, because reality lacks cinematography. Open for: Collaboration: Partners. Walt and Jesse, minus the felonies. Let's cook something 99.1% pure. Opportunities: AI/ML internships, freelance work, contracts, startup projects, research, development. Something meaningful and dangerous? I'm listening. Better call Naveen. Discussion: Code, AI, cricket (I will argue, I'm the one who knocks), gym science, movies, startups, tech, or the slow collapse of human attention spans through TikTok. Anything. Say my name and start talking. Mentorship: Learning fast. Sharing faster. Teacher, student, either direction, like Walt and Jesse. Yeah, science!">
 
-<a href="mailto:naveenwork1718@gmail.com"><img src="Assets/desert/btn-email.svg" width="40%" alt="Email: hit me up"></a>
-<a href="https://linkedin.com"><img src="Assets/desert/btn-linkedin.svg" width="40%" alt="LinkedIn: connect"></a>
+<a href="mailto:naveenwork1718@gmail.com"><img src="Assets/desert/btn-email.svg" width="40%" alt="Email: better call Naveen"></a>
+<a href="https://linkedin.com"><img src="Assets/desert/btn-linkedin.svg" width="40%" alt="LinkedIn: let's talk business"></a>
 
 <br>
 <picture><source media="(prefers-color-scheme: light)" srcset="Assets/desert/chap-surveillance-light.svg"><img src="Assets/desert/chap-surveillance.svg" width="100%" alt="Chapter V: Surveillance"></picture>
 
-<img src="https://streak-stats.demolab.com/?user=naveenlabs&hide_border=true&border_radius=14&background=14100D&ring=F2A541&fire=E0702F&currStreakNum=F2E6CC&sideNums=F2E6CC&currStreakLabel=F2A541&sideLabels=9A8A73&dates=7D6F5C&stroke=3A2E24" width="62%" alt="Contribution streak">
+<img src="https://streak-stats.demolab.com/?user=naveenlabs&hide_border=true&border_radius=14&background=14100D&ring=F2A541&fire=E0702F&currStreakNum=F2E6CC&sideNums=F2E6CC&currStreakLabel=F2A541&sideLabels=9A8A73&dates=7D6F5C&stroke=3A2E24" width="62%" alt="Contribution streak: the empire keeps growing">
 
 <details>
-<summary><kbd>&nbsp;🧪&nbsp; do NOT click this&nbsp;</kbd></summary>
+<summary><kbd>&nbsp;🧪&nbsp; do NOT open this&nbsp;</kbd></summary>
 <br>
-<img src="Assets/desert/evidence.svg" width="100%" alt="Evidence #000: curious_enough_to_hire_me. You clicked it. Zero impulse control. Respect. That's the exact energy I bring to a bug at 3AM: I see the button, I press the button.">
+<img src="Assets/desert/evidence.svg" width="100%" alt="Evidence #000: curious_enough_to_hire_me. You opened it. Zero impulse control. Respect. That's me at 3AM with a bug: I see the button, I press the button. Tread lightly next time. Or don't. I like you.">
 </details>
 
-<img src="Assets/desert/footer.svg" width="100%" alt="End credits. I don't write code. I build the future. No cap on god bro !!! LET'S GO.">
+<img src="Assets/desert/footer.svg" width="100%" alt="End credits. I don't write code. I build the future. I am the one who knocks. Say my name. Naveen. Yeah, science!">
 
 </div>
