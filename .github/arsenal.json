@@ -3,82 +3,82 @@
   "cards": [
     {
       "repo": "Evolutionary-Creatures-Mountain-Climbing",
-      "image": "Assets/arsenal/Evolutionary-Creatures-Mountain-Climbing.webp",
+      "image": "Assets/arsenal/desert/Evolutionary-Creatures-Mountain-Climbing.webp",
       "alt": "Evolutionary Creatures: genetic algorithm creatures climbing a mountain in PyBullet"
     },
     {
       "repo": "OTO-Decks-DJ",
-      "image": "Assets/arsenal/OTO-Decks-DJ.webp",
+      "image": "Assets/arsenal/desert/OTO-Decks-DJ.webp",
       "alt": "OTO Decks: dual-deck DJ mixer in C++17 and JUCE"
     },
     {
       "repo": "Cricket-World-Cup-Analytics-Database",
-      "image": "Assets/arsenal/Cricket-World-Cup-Analytics-Database.webp",
+      "image": "Assets/arsenal/desert/Cricket-World-Cup-Analytics-Database.webp",
       "alt": "Cricket World Cup Analytics Database: 398 matches, 15 SQL investigations"
     },
     {
       "repo": "Skinmaxxing-App",
-      "image": "Assets/arsenal/Skinmaxxing-App.webp",
+      "image": "Assets/arsenal/desert/Skinmaxxing-App.webp",
       "alt": "Skinmaxxing: local-first skincare PWA"
     },
     {
       "repo": "Network-Intrusion-Detection-Deep-Learning",
-      "image": "Assets/arsenal/Network-Intrusion-Detection-Deep-Learning.webp",
+      "image": "Assets/arsenal/desert/Network-Intrusion-Detection-Deep-Learning.webp",
       "alt": "Network Intrusion Detection: deep learning on CIC-IDS2017"
     },
     {
       "repo": "Natural-Language-Processing-goEmotions",
-      "image": "Assets/arsenal/Natural-Language-Processing-goEmotions.webp",
+      "image": "Assets/arsenal/desert/Natural-Language-Processing-goEmotions.webp",
       "alt": "GoEmotions: multi-label emotion classification, TF-IDF vs DistilBERT"
     },
     {
       "repo": "Image-Processing-App",
-      "image": "Assets/arsenal/Image-Processing-App.webp",
+      "image": "Assets/arsenal/desert/Image-Processing-App.webp",
       "alt": "Image Processing App: live webcam lab in p5.js and ml5.js"
     },
     {
       "repo": "Snooker-Game",
-      "image": "Assets/arsenal/Snooker-Game.webp",
+      "image": "Assets/arsenal/desert/Snooker-Game.webp",
       "alt": "Snooker Game: p5.js and Matter.js"
     },
     {
       "repo": "Event-Management-System",
-      "image": "Assets/arsenal/Event-Management-System.webp",
+      "image": "Assets/arsenal/desert/Event-Management-System.webp",
       "alt": "Eventra: event management system"
     },
     {
       "repo": "2D-Platformer-Game",
-      "image": "Assets/arsenal/2D-Platformer-Game.webp",
+      "image": "Assets/arsenal/desert/2D-Platformer-Game.webp",
       "alt": "2D Platformer: drawn entirely in p5.js code"
     },
     {
       "repo": "Machine-Learning-Comparative-Analysis",
-      "image": "Assets/arsenal/Machine-Learning-Comparative-Analysis.webp",
+      "image": "Assets/arsenal/desert/Machine-Learning-Comparative-Analysis.webp",
       "alt": "Machine Learning Comparative Analysis: PCA and K-Means from scratch"
     },
     {
       "repo": "Audio-Signal-Processing-Suite",
-      "image": "Assets/arsenal/Audio-Signal-Processing-Suite.webp",
+      "image": "Assets/arsenal/desert/Audio-Signal-Processing-Suite.webp",
       "alt": "Audio Signal Processing Suite"
     },
     {
       "repo": "Multimedia-Signal-Processing-Suite",
-      "image": "Assets/arsenal/Multimedia-Signal-Processing-Suite.webp",
+      "image": "Assets/arsenal/desert/Multimedia-Signal-Processing-Suite.webp",
       "alt": "Multimedia Signal Processing Suite"
     },
     {
       "repo": "Weather-Analysis-Toolkit",
-      "image": "Assets/arsenal/Weather-Analysis-Toolkit.webp",
+      "image": "Assets/arsenal/desert/Weather-Analysis-Toolkit.webp",
       "alt": "Weather Analysis Toolkit in C++"
     },
     {
       "repo": "Professional-Portfolio-Website",
-      "image": "Assets/arsenal/Professional-Portfolio-Website.webp",
+      "image": "Assets/arsenal/desert/Professional-Portfolio-Website.webp",
       "alt": "Professional Portfolio Website: my first website ever"
     }
   ],
   "classified": {
-    "image": "Assets/arsenal/classified.webp",
+    "image": "Assets/arsenal/desert/classified.webp",
     "alt": "Classified: final year project, under examiner review"
   }
 }
