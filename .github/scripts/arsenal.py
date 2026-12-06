@@ -81,8 +81,8 @@ def build(pinned):
     parts = [START, rows(top)]
     if rest:
         n = len(rest) - (1 if classified() in rest else 0)
-        more = f'+{n} more project{"s" if n != 1 else ""}' + (' + 1 classified' if CFG.get('classified') and classified() in rest else '')
-        parts.append('<div align="center">\n<details>\n<summary><kbd>&nbsp;▼&nbsp; OPEN THE FULL ARSENAL &nbsp;▼&nbsp;</kbd> &nbsp;<sub>' + more + ' · same unhinged polish</sub></summary>\n\n' + rows(rest) + '\n\n</details>\n</div>')
+        more = f'+{n} more batch{"es" if n != 1 else ""}' + (' + 1 classified' if CFG.get('classified') and classified() in rest else '')
+        parts.append('<div align="center">\n<details>\n<summary><kbd>&nbsp;▼&nbsp; OPEN THE FULL ARSENAL &nbsp;▼&nbsp;</kbd> &nbsp;<sub>' + more + ' · 99.1% pure, every one</sub></summary>\n\n' + rows(rest) + '\n\n</details>\n</div>')
     parts.append(END)
     return '\n\n'.join(parts)
 

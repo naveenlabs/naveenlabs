@@ -35,7 +35,7 @@
 
 <div align="center">
 <details>
-<summary><kbd>&nbsp;▼&nbsp; OPEN THE FULL ARSENAL &nbsp;▼&nbsp;</kbd> &nbsp;<sub>+9 more projects + 1 classified · same unhinged polish</sub></summary>
+<summary><kbd>&nbsp;▼&nbsp; OPEN THE FULL ARSENAL &nbsp;▼&nbsp;</kbd> &nbsp;<sub>+9 more batches + 1 classified · 99.1% pure, every one</sub></summary>
 
 <p align="center">
   <a href="https://github.com/naveenlabs/Skinmaxxing-App"><img src="Assets/arsenal/desert/Skinmaxxing-App.webp" width="32.5%" alt="Skinmaxxing: local-first skincare PWA"></a>
