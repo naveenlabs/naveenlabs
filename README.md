@@ -78,7 +78,7 @@
 <details>
 <summary><kbd>&nbsp;🧪&nbsp; do NOT open this&nbsp;</kbd></summary>
 <br>
-<img src="Assets/desert/evidence.svg" width="100%" alt="Evidence #000: curious_enough_to_hire_me. You opened it. Zero impulse control. Respect. That's me at 3AM with a bug: I see the button, I press the button. Tread lightly next time. Or don't. I like you.">
+<img src="Assets/desert/evidence.svg" width="100%" alt="Exhibit #000: curious_enough_to_hire_me, the one who knocks. You opened it. No half measures. Tread lightly next time. That's me at 3AM with a bug: I see the button, I press the button.">
 </details>
 
 <img src="Assets/desert/footer.svg" width="100%" alt="End credits. I don't write code. I build the future. I am the one who knocks. Say my name. Naveen. Yeah, science!">
