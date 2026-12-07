@@ -22,14 +22,14 @@
 <!-- ARSENAL:START -->
 
 <p align="center">
-  <a href="https://github.com/naveenlabs/Evolutionary-Creatures-Mountain-Climbing"><img src="Assets/arsenal/desert/Evolutionary-Creatures-Mountain-Climbing.webp" width="32.5%" alt="Evolutionary Creatures: genetic algorithm creatures climbing a mountain in PyBullet"></a>
-  <a href="https://github.com/naveenlabs/Network-Intrusion-Detection-Deep-Learning"><img src="Assets/arsenal/desert/Network-Intrusion-Detection-Deep-Learning.webp" width="32.5%" alt="Network Intrusion Detection: deep learning on CIC-IDS2017"></a>
-  <a href="https://github.com/naveenlabs/OTO-Decks-DJ"><img src="Assets/arsenal/desert/OTO-Decks-DJ.webp" width="32.5%" alt="OTO Decks: dual-deck DJ mixer in C++17 and JUCE"></a>
+  <a href="https://github.com/naveenlabs/Evolutionary-Creatures-Mountain-Climbing"><img src="Assets/arsenal/evidence/Evolutionary-Creatures-Mountain-Climbing.webp" width="32.5%" alt="Evolutionary Creatures: genetic algorithm creatures climbing a mountain in PyBullet"></a>
+  <a href="https://github.com/naveenlabs/Network-Intrusion-Detection-Deep-Learning"><img src="Assets/arsenal/evidence/Network-Intrusion-Detection-Deep-Learning.webp" width="32.5%" alt="Network Intrusion Detection: deep learning on CIC-IDS2017"></a>
+  <a href="https://github.com/naveenlabs/OTO-Decks-DJ"><img src="Assets/arsenal/evidence/OTO-Decks-DJ.webp" width="32.5%" alt="OTO Decks: dual-deck DJ mixer in C++17 and JUCE"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/naveenlabs/Cricket-World-Cup-Analytics-Database"><img src="Assets/arsenal/desert/Cricket-World-Cup-Analytics-Database.webp" width="32.5%" alt="Cricket World Cup Analytics Database: 398 matches, 15 SQL investigations"></a>
-  <a href="https://github.com/naveenlabs/Audio-Signal-Processing-Suite"><img src="Assets/arsenal/desert/Audio-Signal-Processing-Suite.webp" width="32.5%" alt="Audio Signal Processing Suite"></a>
-  <a href="https://github.com/naveenlabs/Machine-Learning-Comparative-Analysis"><img src="Assets/arsenal/desert/Machine-Learning-Comparative-Analysis.webp" width="32.5%" alt="Machine Learning Comparative Analysis: PCA and K-Means from scratch"></a>
+  <a href="https://github.com/naveenlabs/Cricket-World-Cup-Analytics-Database"><img src="Assets/arsenal/evidence/Cricket-World-Cup-Analytics-Database.webp" width="32.5%" alt="Cricket World Cup Analytics Database: 398 matches, 15 SQL investigations"></a>
+  <a href="https://github.com/naveenlabs/Audio-Signal-Processing-Suite"><img src="Assets/arsenal/evidence/Audio-Signal-Processing-Suite.webp" width="32.5%" alt="Audio Signal Processing Suite"></a>
+  <a href="https://github.com/naveenlabs/Machine-Learning-Comparative-Analysis"><img src="Assets/arsenal/evidence/Machine-Learning-Comparative-Analysis.webp" width="32.5%" alt="Machine Learning Comparative Analysis: PCA and K-Means from scratch"></a>
 </p>
 
 <div align="center">
@@ -37,22 +37,22 @@
 <summary><kbd>&nbsp;▼&nbsp; OPEN THE FULL ARSENAL &nbsp;▼&nbsp;</kbd> &nbsp;<sub>+9 more batches + 1 classified · 99.1% pure, every one</sub></summary>
 
 <p align="center">
-  <a href="https://github.com/naveenlabs/Skinmaxxing-App"><img src="Assets/arsenal/desert/Skinmaxxing-App.webp" width="32.5%" alt="Skinmaxxing: local-first skincare PWA"></a>
-  <a href="https://github.com/naveenlabs/Natural-Language-Processing-goEmotions"><img src="Assets/arsenal/desert/Natural-Language-Processing-goEmotions.webp" width="32.5%" alt="GoEmotions: multi-label emotion classification, TF-IDF vs DistilBERT"></a>
-  <a href="https://github.com/naveenlabs/Image-Processing-App"><img src="Assets/arsenal/desert/Image-Processing-App.webp" width="32.5%" alt="Image Processing App: live webcam lab in p5.js and ml5.js"></a>
+  <a href="https://github.com/naveenlabs/Skinmaxxing-App"><img src="Assets/arsenal/evidence/Skinmaxxing-App.webp" width="32.5%" alt="Skinmaxxing: local-first skincare PWA"></a>
+  <a href="https://github.com/naveenlabs/Natural-Language-Processing-goEmotions"><img src="Assets/arsenal/evidence/Natural-Language-Processing-goEmotions.webp" width="32.5%" alt="GoEmotions: multi-label emotion classification, TF-IDF vs DistilBERT"></a>
+  <a href="https://github.com/naveenlabs/Image-Processing-App"><img src="Assets/arsenal/evidence/Image-Processing-App.webp" width="32.5%" alt="Image Processing App: live webcam lab in p5.js and ml5.js"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/naveenlabs/Snooker-Game"><img src="Assets/arsenal/desert/Snooker-Game.webp" width="32.5%" alt="Snooker Game: p5.js and Matter.js"></a>
-  <a href="https://github.com/naveenlabs/Event-Management-System"><img src="Assets/arsenal/desert/Event-Management-System.webp" width="32.5%" alt="Eventra: event management system"></a>
-  <a href="https://github.com/naveenlabs/2D-Platformer-Game"><img src="Assets/arsenal/desert/2D-Platformer-Game.webp" width="32.5%" alt="2D Platformer: drawn entirely in p5.js code"></a>
+  <a href="https://github.com/naveenlabs/Snooker-Game"><img src="Assets/arsenal/evidence/Snooker-Game.webp" width="32.5%" alt="Snooker Game: p5.js and Matter.js"></a>
+  <a href="https://github.com/naveenlabs/Event-Management-System"><img src="Assets/arsenal/evidence/Event-Management-System.webp" width="32.5%" alt="Eventra: event management system"></a>
+  <a href="https://github.com/naveenlabs/2D-Platformer-Game"><img src="Assets/arsenal/evidence/2D-Platformer-Game.webp" width="32.5%" alt="2D Platformer: drawn entirely in p5.js code"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/naveenlabs/Multimedia-Signal-Processing-Suite"><img src="Assets/arsenal/desert/Multimedia-Signal-Processing-Suite.webp" width="32.5%" alt="Multimedia Signal Processing Suite"></a>
-  <a href="https://github.com/naveenlabs/Weather-Analysis-Toolkit"><img src="Assets/arsenal/desert/Weather-Analysis-Toolkit.webp" width="32.5%" alt="Weather Analysis Toolkit in C++"></a>
-  <a href="https://github.com/naveenlabs/Professional-Portfolio-Website"><img src="Assets/arsenal/desert/Professional-Portfolio-Website.webp" width="32.5%" alt="Professional Portfolio Website: my first website ever"></a>
+  <a href="https://github.com/naveenlabs/Multimedia-Signal-Processing-Suite"><img src="Assets/arsenal/evidence/Multimedia-Signal-Processing-Suite.webp" width="32.5%" alt="Multimedia Signal Processing Suite"></a>
+  <a href="https://github.com/naveenlabs/Weather-Analysis-Toolkit"><img src="Assets/arsenal/evidence/Weather-Analysis-Toolkit.webp" width="32.5%" alt="Weather Analysis Toolkit in C++"></a>
+  <a href="https://github.com/naveenlabs/Professional-Portfolio-Website"><img src="Assets/arsenal/evidence/Professional-Portfolio-Website.webp" width="32.5%" alt="Professional Portfolio Website: my first website ever"></a>
 </p>
 <p align="center">
-  <img src="Assets/arsenal/desert/classified.webp" width="32.5%" alt="Classified: final year project, under examiner review">
+  <img src="Assets/arsenal/evidence/classified.webp" width="32.5%" alt="Classified: final year project, under examiner review">
 </p>
 
 </details>
